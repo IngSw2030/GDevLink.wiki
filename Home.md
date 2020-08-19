@@ -2,7 +2,7 @@
 Aplicación web que busca facilitar el contacto entre desarrolladores de videojuegos y el intercambio de conocimiento entre ellos.
 ## Equipo: Deltasoft
 ### Juan Carlos Suárez Jaimes
-<img src="https://user-images.githubusercontent.com/69251328/90685200-10b72600-e22f-11ea-811b-7873bf182371.png" border="" width="200" ><br></br>
+<img src="https://user-images.githubusercontent.com/69251328/90685200-10b72600-e22f-11ea-811b-7873bf182371.png" border="" width="150" ><br></br>
 21 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
 >Rol: Líder de proyecto
 

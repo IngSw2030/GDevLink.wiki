@@ -14,7 +14,7 @@
 >Rol: Líder de calidad.
 
 ### Gabriel Gomez Corredor
-![](https://www.facebook.com/photo.php?fbid=10155927051537779&set=t.100000731865001&type=3)
+C:\Users\cw0005\Documents
 22 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
 >Rol: Líder de desarrollo.
 

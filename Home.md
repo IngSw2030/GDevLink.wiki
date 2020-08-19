@@ -14,7 +14,7 @@ Aplicación web que busca facilitar el contacto entre desarrolladores de videoj
 21 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
 >Rol: Líder de calidad.
 
-### Gabriel Gomez Corredor
+### Gabriel Gomez Corredor![](https://ibb.co/8XxvzsZ)
 22 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
 >Rol: Líder de desarrollo.
 

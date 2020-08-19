@@ -10,7 +10,7 @@
 >Rol: Líder de arquitectura
 
 ### Diego Andrés Burgos Melo
-![](https://ibb.co/ZXMVQDw)
+###![](https://ibb.co/ZXMVQDw)
 21 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
 >Rol: Líder de calidad.
 

@@ -12,7 +12,7 @@ Aplicación web que busca facilitar el contacto entre desarrolladores de videoj
 
 ### Diego Andrés Burgos Melo
 
-<a href="https://ibb.co/0cqJnpG"><img src="https://i.ibb.co/Qf9mJ7K/photo5040063432761649304.jpg" alt="photo5040063432761649304" border="0" width="150" "></a><br></br>
+<a href="https://ibb.co/0cqJnpG"><img src="https://i.ibb.co/Qf9mJ7K/photo5040063432761649304.jpg" alt="photo5040063432761649304" border="0" width="150"></a><br></br>
 21 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
 >Rol: Líder de calidad.
 

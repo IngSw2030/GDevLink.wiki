@@ -7,6 +7,7 @@ Aplicación web que busca facilitar el contacto entre desarrolladores de videoj
 >Rol: Líder de proyecto
 
 ### Santiago Caroprese Hidalgo
+<img src="https://user-images.githubusercontent.com/66383253/90687713-e10a1d00-e232-11ea-88b7-d384652aa2c9.jpg" border="" width="200" ><br></br>
 20 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
 >Rol: Líder de arquitectura
 

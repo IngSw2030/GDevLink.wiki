@@ -10,7 +10,7 @@ Aplicación web que busca facilitar el contacto entre desarrolladores de videoj
 >Rol: Líder de arquitectura
 
 ### Diego Andrés Burgos Melo
-![](<a href="https://ibb.co/DbYvyWN"><img src="https://i.ibb.co/mB02wTm/photo5040063432761649303.jpg" alt="photo5040063432761649303" border="0"></a>)
+<a href="https://ibb.co/DbYvyWN"><img src="https://i.ibb.co/mB02wTm/photo5040063432761649303.jpg" alt="photo5040063432761649303" border="" width="300" ></a><br></br>
 21 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
 >Rol: Líder de calidad.
 

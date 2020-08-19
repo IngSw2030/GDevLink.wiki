@@ -1,6 +1,6 @@
-# Deltasoft
-### Proyecto: GDevLink
-## Integrantes
+# GDevLink
+Aplicación web que busca facilitar el contacto entre desarrolladores de videojuegos y el intercambio de conocimiento entre ellos.
+## Equipo: Deltasoft
 ### Juan Carlos Suárez Jaimes
 21 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
 >Rol: Líder de proyecto

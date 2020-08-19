@@ -1,5 +1,4 @@
-# Presentación del grupo
-### Nombre: Deltasoft
+# Deltasoft
 ### Proyecto: GDevLink
 ## Integrantes
 ### Juan Carlos Suárez Jaimes

@@ -10,7 +10,7 @@ Aplicación web que busca facilitar el contacto entre desarrolladores de videoj
 20 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
 >Rol: Líder de arquitectura
 
-<h1 Diego Andrés Burgos Melo style ="text-aling"> </h1>
+<h1 Diego Andrés Burgos Melo style ="text-aling;center"> </h1>
 
 <a href="https://ibb.co/0cqJnpG"><img src="https://i.ibb.co/Qf9mJ7K/photo5040063432761649304.jpg" alt="photo5040063432761649304" border="0" width="150"></a><br></br>
 21 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.

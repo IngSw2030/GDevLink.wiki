@@ -22,6 +22,6 @@ Aplicación web que busca facilitar el contacto entre desarrolladores de videoj
 >Rol: Líder de desarrollo.
 
 ### Juan Pablo Mendez Perdomo
-<a href="https://ibb.co/w7sNb9G"><img src="https://i.ibb.co/Mf6DjYw/Whats-App-Image-2020-08-19-at-2-58-53-PM.jpg" alt="Whats-App-Image-2020-08-19-at-2-58-53-PM" border=""  width="300"></a><br></br>
+<a href="https://ibb.co/w7sNb9G"><img src="https://i.ibb.co/Mf6DjYw/Whats-App-Image-2020-08-19-at-2-58-53-PM.jpg" alt="Whats-App-Image-2020-08-19-at-2-58-53-PM" border=""  width="150"></a><br></br>
 21 años. Estudiante de septimo semestre de Ingenieria de sistemas de la Pontifica Universidad Javeriana.
 >Rol: Lider de configuracion.

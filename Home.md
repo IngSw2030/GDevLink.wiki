@@ -11,12 +11,14 @@ Aplicación web que busca facilitar el contacto entre desarrolladores de videoj
 >Rol: Líder de arquitectura
 
 ### Diego Andrés Burgos Melo
-<a href="https://ibb.co/0cqJnpG"><img src="https://i.ibb.co/Qf9mJ7K/photo5040063432761649304.jpg" alt="photo5040063432761649304" border="0" width="1500" style="text-align:center"></a><br></br>
+<center>
+<a href="https://ibb.co/0cqJnpG"><img src="https://i.ibb.co/Qf9mJ7K/photo5040063432761649304.jpg" alt="photo5040063432761649304" border="0" width="150" "></a><br></br>
+</center>
 21 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
 >Rol: Líder de calidad.
 
 ### Gabriel Gomez Corredor
-<a href="https://ibb.co/8XxvzsZ"><img src="https://i.ibb.co/d7pCbMY/Anotaci-n-2020-08-19-145814.png" alt="Anotaci-n-2020-08-19-145814" border="25" width=150></a>![](https://ibb.co/8XxvzsZ)
+<a href="https://ibb.co/8XxvzsZ"><img src="https://i.ibb.co/d7pCbMY/Anotaci-n-2020-08-19-145814.png" alt="Anotaci-n-2020-08-19-145814" border="25" width=700></a>![](https://ibb.co/8XxvzsZ)
 <br></br>
 22 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
 >Rol: Líder de desarrollo.

@@ -1,1 +1,0 @@
-Estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana. Actualmente tengo 21 años

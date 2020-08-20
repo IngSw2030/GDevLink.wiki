@@ -23,7 +23,7 @@ Aplicación web que busca facilitar el contacto entre desarrolladores de videoj
 Mis gustos de énfasis estan orientados hacia la construcción de Software y Sistemas de Información y Gestión. <br></br>
 Me gusta seguir enriqueciendo mi conocimiento como ingeniero y aspiro en un futuro poner en practica todo mi conocimiento y experiencia en un mundo laboral que aporte en el desarrollo tecnológico del país.
 <br></br>
-<b>Correo:</b><i>gomezcgabriel1998@gmail.com</i>
+<b>Correo: </b><i> gomezcgabriel1998@gmail.com</i>
 >Rol: Líder de desarrollo.
 ---
 ### Juan Pablo Mendez Perdomo

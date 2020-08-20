@@ -8,7 +8,7 @@ Tengo 21 años y actualmente estoy cursando séptimo semestre de Ingeniería de 
 ---
 ### Santiago Caroprese Hidalgo
 <img src="https://user-images.githubusercontent.com/66383253/90687713-e10a1d00-e232-11ea-88b7-d384652aa2c9.jpg" border="" width="200" ><br></br>
-20 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
+Tengo 20 años. Nací en Arauca y viví 7 años en Cali. Soy estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Me interesa realizar el énfasis de construcción de software, complementado con sistemas inteligentes y computación gráfica. No tengo planes hacia futuro.
 >Rol: Líder de arquitectura
 ---
 ### Diego Andrés Burgos Melo 

@@ -30,3 +30,8 @@ Me gusta seguir enriqueciendo mi conocimiento como ingeniero y aspiro en un futu
 <a href="https://ibb.co/w7sNb9G"><img src="https://i.ibb.co/Mf6DjYw/Whats-App-Image-2020-08-19-at-2-58-53-PM.jpg" alt="Whats-App-Image-2020-08-19-at-2-58-53-PM" border=""  width="200"></a><br></br>
 21 años. Estudiante de septimo semestre de Ingenieria de sistemas de la Pontifica Universidad Javeriana.
 >Rol: Lider de configuracion.
+---
+### Daniel Hernández García
+Tengo 22 años de edad. Soy estudiante de la Pontificia Universidad Javeriana, actualmente cursando séptimo semestre de ingeniería de sistemas y sexto semestre de música. En ingeniería me interesa principalmente realizar el énfasis de sistemas inteligentes, mientras que en música me encuentro en el énfasis de interpretación. Soy una persona que se interesa en adquirir nuevos conocimientos y habilidades. A futuro me interesaría trabajar en entornos de investigación y desarrollo.
+
+>Rol: Soporte General

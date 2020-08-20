@@ -14,13 +14,15 @@ Tengo 21 años y actualmente estoy cursando séptimo semestre de Ingeniería de 
 ### Diego Andrés Burgos Melo 
 <a href="https://ibb.co/0cqJnpG"><img src="https://i.ibb.co/Qf9mJ7K/photo5040063432761649304.jpg" alt="photo5040063432761649304" border="0" width="200"></a><br></br>
 21 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
+Me gustaría realizar énfasis de redes y comunicaciones, de la misma manera sistemas de información y gestión. Ya que pienso que son dos enfoques que en la actualidad vienen siendo cada día mas importantes y me abren una puerta enorme en el mercado laboral. <br></br>
+En mis tiempos libres disfruto la naturaleza y realizar deportes como la equitación y el senderismo.
 >Rol: Líder de calidad.
 ---
 ### Gabriel Gomez Corredor
 <a href="https://ibb.co/8XxvzsZ"><img src="https://i.ibb.co/d7pCbMY/Anotaci-n-2020-08-19-145814.png" alt="Anotaci-n-2020-08-19-145814" border="0" width=200></a>![](https://ibb.co/8XxvzsZ)
 <br></br>
 22 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
-Mis gustos de énfasis estan orientados hacia la construcción de Software y Sistemas de Información y Gestión. <br></br>
+Mis gustos de énfasis están orientados hacia la construcción de Software y Sistemas de Información y Gestión. <br></br>
 Me gusta seguir enriqueciendo mi conocimiento como ingeniero y aspiro en un futuro poner en practica todo mi conocimiento y experiencia en un mundo laboral que aporte en el desarrollo tecnológico del país.
 <br></br>
 <b>Correo: </b><i> gomezcgabriel1998@gmail.com</i>

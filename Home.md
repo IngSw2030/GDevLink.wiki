@@ -3,7 +3,7 @@ Aplicación web que busca facilitar el contacto entre desarrolladores de videoj
 ## Equipo: Deltasoft
 ### Juan Carlos Suárez Jaimes
 <img src="https://user-images.githubusercontent.com/69251328/90685200-10b72600-e22f-11ea-811b-7873bf182371.png" border="" width="200" ><br></br>
-Tengo 21 años y actualmente estoy cursando séptimo semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Planeo realizar los énfasis de Construcción de Software, Computación Gráfica y Sistemas Inteligentes. Me interesan el desarrollo de videojuegos y la construcción de software enfocado hacia la creatividad.
+Tengo 21 años y actualmente estoy cursando séptimo semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Planeo realizar los énfasis de Construcción de Software, Computación Gráfica y Sistemas Inteligentes. Me interesan el desarrollo de videojuegos y la construcción de software orientado hacia el arte y la creatividad.
 >Rol: Líder de proyecto
 ---
 ### Santiago Caroprese Hidalgo

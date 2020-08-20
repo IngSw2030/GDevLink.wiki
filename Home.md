@@ -20,7 +20,8 @@ Aplicación web que busca facilitar el contacto entre desarrolladores de videoj
 <a href="https://ibb.co/8XxvzsZ"><img src="https://i.ibb.co/d7pCbMY/Anotaci-n-2020-08-19-145814.png" alt="Anotaci-n-2020-08-19-145814" border="25" width=200></a>![](https://ibb.co/8XxvzsZ)
 <br></br>
 22 años. Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
-Mis gustos de énfasis estan orientados hacia la construcción de Software y Sistemas de Información y Gestión. Me apasiona seguir enriqueciendo mi conocimiento como ingeniero y aspiro en un futuro poner en practica todo mi conocimiento y experiencia en un mundo laboral que aporte en el desarrollo tecnológico del país.
+Mis gustos de énfasis estan orientados hacia la construcción de Software y Sistemas de Información y Gestión. <br></br>
+Me gusta seguir enriqueciendo mi conocimiento como ingeniero y aspiro en un futuro poner en practica todo mi conocimiento y experiencia en un mundo laboral que aporte en el desarrollo tecnológico del país.
 Correo: gomezcgabriel1998@gmail.com
 >Rol: Líder de desarrollo.
 ---

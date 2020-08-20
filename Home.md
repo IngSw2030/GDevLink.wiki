@@ -28,7 +28,7 @@ Me gusta seguir enriqueciendo mi conocimiento como ingeniero y aspiro en un futu
 ---
 ### Juan Pablo Mendez Perdomo
 <a href="https://ibb.co/w7sNb9G"><img src="https://i.ibb.co/Mf6DjYw/Whats-App-Image-2020-08-19-at-2-58-53-PM.jpg" alt="Whats-App-Image-2020-08-19-at-2-58-53-PM" border=""  width="200"></a><br></br>
-21 años. Estudiante de septimo semestre de Ingenieria de sistemas de la Pontifica Universidad Javeriana.
+21 años. Estudiante de séptimo semestre de Ingeniería de sistemas de la Pontifica Universidad Javeriana. Me gustaría enfocarme en el énfasis de seguridad informática y posiblemente en el área de inteligencia artificial, de igual manera como buen ingeniero trato de aprender día a día para poder aportar al pais con mis conocimientos.
 >Rol: Lider de configuracion.
 ---
 ### Daniel Hernández García
